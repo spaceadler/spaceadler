@@ -16,7 +16,7 @@ Computer engineering student, working toward flight software and FPGA design.
 
 I like knowing what a program does on the hardware it runs on. So far that has meant building a 16-bit computer up from NAND gates in nand2tetris, writing a Tetris game in C that follows MISRA C:2012 and the JPL Power of 10 rules (yes, I know), and measuring how much faster one CPU instruction counts leading zeros than a loop does. Those rules were written for flight software, so technically the Tetris could run on a space station. I also work on Quanser drones in a research lab.
 
-I want to work in aerospace, on systems where the chip and the firmware are designed together rather than one after the other. EAGLE is where I'm working that out: a Phase A study of a fault-tolerant flight computer, where every design decision gets argued on paper before any hardware exists. After that I want to get into real-time operating systems.
+I want to work in aerospace, on systems where the chip and the firmware are designed together rather than one after the other. EAGLE is where I'm working that out: a Phase A architecture study for a fault-tolerant sounding-rocket flight computer, verified as a FlatSat, where every design decision gets argued on paper before any hardware exists. After that I want to get into real-time operating systems.
 
 At home, a Raspberry Pi runs my own cloud: music, films and series, photos, an office suite, my notes, and the Gitea that hosts every repo here, with no cloud provider involved. On top of it runs adlerOS, a macOS-style home screen in the browser that turns every app into a window, with modes for a phone, a TV and a car.
 
@@ -28,7 +28,7 @@ At home, a Raspberry Pi runs my own cloud: music, films and series, photos, an o
 
 | Project | What it is |
 |---|---|
-| [EAGLE](https://github.com/spaceadler/EAGLE) | Phase A study of a fault-tolerant flight computer (RTOS microcontrollers, F´, an FPGA supervisor), written as decision records, with NASA's Ingenuity as the reference design. Docs only so far |
+| [EAGLE](https://github.com/spaceadler/EAGLE) | Phase A architecture study for a fault-tolerant sounding-rocket flight computer (RTOS microcontrollers, F´, an FPGA supervisor), verified as a FlatSat and written as decision records, with NASA's Ingenuity as the fault-management benchmark. Docs only so far |
 | [spacetetris](https://github.com/spaceadler/spacetetris) | Tetris in C, written to follow MISRA C:2012 and the JPL Power of 10 rules, with the I/O split out so it can be ported to an RTOS |
 | [nand2tetris](https://github.com/spaceadler/nand2tetris) | 29 chips in HDL, from a NAND gate to the ALU, RAM, CPU and a complete computer |
 | [UART_TX](https://github.com/spaceadler/UART_TX) | UART transmitter in VHDL: 50 MHz clock in, 115,200 baud 8N1 out |
@@ -73,7 +73,7 @@ At home, a Raspberry Pi runs my own cloud: music, films and series, photos, an o
 
 ## Working On
 
-- Deciding EAGLE's vehicle and fault-tolerance pattern
+- Deciding EAGLE's fault-tolerance pattern and pyro fire chain
 - Porting spacetetris to an RTOS
 - RISC-V (RV32I) at university
 
