@@ -14,7 +14,7 @@ Computer engineering student, working toward flight software and FPGA design.
 
 ## About
 
-I like knowing what a program does on the hardware it runs on. So far that has meant building a 16-bit computer up from NAND gates in nand2tetris, writing a Tetris game in C that follows MISRA C:2012 and the JPL Power of 10 rules (yes, I know), and measuring how much faster one CPU instruction counts leading zeros than a loop does. Those rules were written for flight software, so technically the Tetris could run on a space station. I also work on Quanser drones in a research lab.
+I like knowing what a program does on the hardware it runs on. So far that has meant building a 16-bit computer up from NAND gates in nand2tetris, writing a Tetris game in C that follows MISRA C:2012 and the JPL Power of 10 rules (yes, I know), and measuring how much faster one CPU instruction counts leading zeros than a loop does. Those rules were written for flight software, so technically the Tetris could run on a space station. I also work on drones in a research lab.
 
 I want to work in aerospace, on systems where the chip and the firmware are designed together rather than one after the other. EAGLE is where I'm working that out: a Phase A architecture study for a fault-tolerant sounding-rocket flight computer, verified as a FlatSat, where every design decision gets argued on paper before any hardware exists. After that I want to get into real-time operating systems.
 
