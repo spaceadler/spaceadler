@@ -2,7 +2,7 @@
 
 I study computer engineering, and at some point I realised that I had no idea what computers are actually made of. So I go down until I hit the bottom, and then I build it back up myself.
 
-I make videos about it on [YouTube](https://www.youtube.com/@spaceadler), and the longer write-ups are on [spaceadler.com](https://spaceadler.com/en/).
+I produce videos about it on [YouTube](https://www.youtube.com/@spaceadler), and the longer write-ups are on [spaceadler.com](https://spaceadler.com/en/).
 
 Some things you'll find here:
 
