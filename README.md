@@ -10,6 +10,3 @@ Some things you'll find here:
 - [spacetetris](https://github.com/spaceadler/spacetetris), Tetris in C that follows NASA JPL's rules for code that can't fail
 - [EAGLE](https://github.com/spaceadler/EAGLE), the flight computer I'm currently working through. It's only documents so far, because I want to argue about every decision on paper first
 - [homelab](https://github.com/spaceadler/homelab), my own cloud on a Raspberry Pi, and [adlerOS](https://github.com/spaceadler/adleros), the screen on top of it
-
----
-*powered by logic, coffee, and many sleepless nights*
